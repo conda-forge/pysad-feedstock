@@ -10,7 +10,7 @@ source:
   sha256: 75884abe09d2fedc48b78cdad431c022887111dd014141b7304b78df9eee6322
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
@@ -21,7 +21,7 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - numpy >=1.22.4
+    - numpy >=1.23
     - scikit-learn >=1.4.2
     - scipy >=1.13.0
 
