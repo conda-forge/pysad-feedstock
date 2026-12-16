@@ -1,5 +1,5 @@
 context:
-  version: "0.10.0"
+  version: "0.10.1"
 
 package:
   name: pysad
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pysad/pysad-${{ version }}.tar.gz
-  sha256: b5264e2f1aef957fb8cd3b205a8e9289f80711775eb62c53d8340caae975f7b6
+  sha256: b8096f282ee3f62b6d94066f697a9312ab2aad0cd297fc7b730290c51d94d324
 
 build:
   number: 0
